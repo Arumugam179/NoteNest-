@@ -1,0 +1,6 @@
+{
+  "name": "NoteNest — Smart Notes Manager",
+  "description": "A clean, responsive smart notes management dashboard with full CRUD operations, category filtering, live search, and browser Local Storage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
